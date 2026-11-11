@@ -1,6 +1,7 @@
 {
 	"Models": [
-		"models/xinus22/fuma_updated.mdl"
+		"models/xinus22/fuma_updated.mdl",
+		"models/xinus22/fuma.mdl"
 	],
 	"Emotes": [
 		[

@@ -1,0 +1,16 @@
+Ketamine_Guy|5|STEAM_0:1:739337875
+
+[HBOMBS Base Pack] bad argument #3 to 'Add' (function expected, got nil)
+  1. Add - lua/includes/modules/hook.lua:31
+   2. unknown - lua/autorun/hb_help.lua:16
+
+
+
+Ketamine_Guy|5|STEAM_0:1:739337875
+
+[HBOMBS Base Pack] bad argument #3 to 'Add' (function expected, got nil)
+  1. Add - lua/includes/modules/hook.lua:31
+   2. unknown - lua/autorun/hb_help.lua:16
+
+
+
