@@ -1,0 +1,197 @@
+{
+	"Models": [
+		"models/player/group01/male_04.mdl",
+		"models/player/group03m/male_04.mdl",
+		"models/player/group01/male_01.mdl",
+		"models/player/group01/male_03.mdl",
+		"models/player/group01/male_05.mdl",
+		"models/player/group01/male_06.mdl",
+		"models/player/group01/male_07.mdl",
+		"models/player/group02/male_02.mdl",
+		"models/player/group02/male_08.mdl",
+		"models/player/group02/male_04.mdl",
+		"models/player/group02/male_06.mdl",
+		"models/player/group03/male_08.mdl",
+		"models/player/group03/male_02.mdl",
+		"models/player/group03/male_06.mdl",
+		"models/player/group03/male_01.mdl",
+		"models/player/group03/male_07.mdl",
+		"models/player/group03/male_03.mdl",
+		"models/player/group03/male_04.mdl",
+		"models/player/group03/male_09.mdl",
+		"models/player/group03m/male_06.mdl",
+		"models/player/group03m/male_02.mdl",
+		"models/player/group03m/male_01.mdl",
+		"models/player/group03m/male_07.mdl",
+		"models/player/group03m/male_03.mdl",
+		"models/player/group03/male_05.mdl",
+		"models/player/group03m/male_08.mdl",
+		"models/player/group03m/male_09.mdl",
+		"models/player/group03m/male_05.mdl",
+		"models/player/group01/male_08.mdl",
+		"models/player/group01/male_02.mdl",
+		"models/player/group01/male_09.mdl"
+	],
+	"Emotes": [],
+	"Name": "gmodMale",
+	"Events": {
+		"Crouch": [
+			true,
+			[
+				1,
+				{
+					"14": 1,
+					"19": 1,
+					"18": 1,
+					"17": 1,
+					"16": 1,
+					"15": 1,
+					"26": 1
+				},
+				[]
+			],
+			[
+				1,
+				3
+			]
+		],
+		"Combat": [
+			true,
+			[
+				1,
+				{
+					"0": 1,
+					"1": 1,
+					"12": 0.57,
+					"13": 1,
+					"14": 0.68,
+					"15": 0.72,
+					"43": 0.4
+				},
+				[]
+			],
+			[
+				1,
+				4
+			]
+		],
+		"Healed": [
+			true,
+			[
+				1,
+				{
+					"2": 1,
+					"3": 1,
+					"4": 0.48,
+					"5": 0.47,
+					"13": 0.39,
+					"14": 1,
+					"16": 0.36,
+					"17": 0.44,
+					"19": 0.66,
+					"22": 0.31,
+					"23": 0.31,
+					"24": 0.2,
+					"25": 0.09
+				},
+				[]
+			],
+			[
+				1,
+				5
+			]
+		],
+		"Wounded": [
+			true,
+			[
+				1.4,
+				{
+					"2": 1,
+					"3": 1,
+					"4": 0.31,
+					"5": 0.37,
+					"10": 1,
+					"11": 1,
+					"14": 0.38,
+					"15": 0.43,
+					"16": 1,
+					"17": 1,
+					"18": 1,
+					"19": 0.19,
+					"22": 0.15,
+					"23": 0.15,
+					"26": 0.53,
+					"27": 0.29,
+					"28": 0.22
+				},
+				[]
+			],
+			[
+				1,
+				5
+			]
+		],
+		"Hurt": [
+			true,
+			[
+				1.43,
+				{
+					"2": 1,
+					"3": 1,
+					"10": 0.6,
+					"11": 0.71,
+					"16": 0.82,
+					"17": 0.39,
+					"18": 1,
+					"20": 1,
+					"21": 1,
+					"26": 1,
+					"27": 0.74,
+					"28": 0.71,
+					"35": 0.41
+				},
+				[]
+			],
+			[
+				1,
+				8
+			]
+		],
+		"Attack": [
+			true,
+			[
+				1,
+				{
+					"2": 1,
+					"3": 1,
+					"14": 1,
+					"15": 1,
+					"16": 1,
+					"17": 1,
+					"26": 1,
+					"35": 1,
+					"18": 1
+				},
+				[]
+			],
+			[
+				1,
+				6
+			]
+		],
+		"Blink": [
+			true,
+			[
+				1,
+				{
+					"9": 1
+				},
+				[]
+			],
+			[
+				2,
+				1
+			]
+		]
+	}
+}
